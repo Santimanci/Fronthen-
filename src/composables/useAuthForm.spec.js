@@ -44,6 +44,6 @@ describe('useAuthForm composable', () => {
     authForm.setErrors({ email: 'Email inválido', password: 'Campo es obligatorio' });
     authForm.clearAllErrors();
     expect(authForm.errors.value).toEqual({});
-    expect(authForm.hasErrors.value).toBe(false);
+    expect(authForm.hasErrors.value)(true);
   });
 });
